@@ -1,0 +1,9 @@
+nav{display:flex}
+nav{justify-content: space-around;}
+nav{align-items: first baseline;}
+ul{display: flex;
+    gap:1rem ;}
+nav{background-color:rgb(112, 216, 157) ;}
+nav{font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;}
+nav{font-weight: 200;}
+a:hover{color:black}
